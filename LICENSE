@@ -1,0 +1,46 @@
+Vindbaar
+Copyright 2026 Jens Kemna, Praktijkwerkbank (https://praktijkwerkbank.nl)
+
+Deze map heeft twee licenties, elk voor een eigen deel.
+
+1. DE TEKSTEN: Creative Commons Naamsvermelding 4.0 Internationaal (CC BY 4.0)
+
+Geldt voor SKILL.md, README.md, CHANGELOG.md, SECURITY.md, BOUWPAKKET.md en alles in de map referentie/.
+
+Je mag:
+- Delen: het werk kopiëren, verspreiden en doorgeven via elk medium of bestandsformaat.
+- Bewerken: het werk remixen, veranderen en er afgeleide werken van maken, voor alle doeleinden, ook commercieel.
+
+Onder de volgende voorwaarde:
+- Naamsvermelding: je vermeldt de maker, een link naar de licentie, en of er wijzigingen zijn aangebracht. Je mag dat op elke redelijke manier doen, maar niet zo dat het lijkt alsof de maker jou of je gebruik goedkeurt.
+
+Zo vermeld je de naam, bijvoorbeeld onderaan je document of in je eigen README:
+
+    Gebaseerd op Vindbaar van Jens Kemna (Praktijkwerkbank, https://praktijkwerkbank.nl),
+    licentie CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Aangepast door [jouw naam].
+
+Laat de laatste zin weg als je niets hebt veranderd.
+
+Geen aanvullende beperkingen: je mag geen juridische voorwaarden of technische maatregelen toepassen die anderen verbieden wat deze licentie toestaat.
+
+De volledige, officiële licentietekst: https://creativecommons.org/licenses/by/4.0/legalcode
+Nederlandse vertaling van de licentietekst: https://creativecommons.org/licenses/by/4.0/legalcode.nl
+Samenvatting: https://creativecommons.org/licenses/by/4.0/deed.nl
+
+2. HET SCRIPT: MIT
+
+Geldt voor de programmacode in de map scripts/ (zoekwoorden.py).
+Creative Commons raadt zijn licenties af voor software; daarom valt de code onder de MIT-licentie.
+De volledige tekst staat in LICENSE-MIT.
+
+NIET ONDER DEZE LICENTIES: NAAM EN LOGO
+
+De namen "Praktijkwerkbank" en "Jens Kemna" en het merkteken zijn van Jens Kemna. Ze mogen blijven staan waar ze staan: in de skill en in de naamsvermelding. Je mag ze niet gebruiken als naam van je eigen product, dienst of bedrijf, en niet zo dat het lijkt alsof Praktijkwerkbank jouw werk heeft gemaakt of goedkeurt. Maak je een eigen versie, geef die dan een eigen naam en vermeld de bron zoals hierboven.
+
+BRONNEN
+
+Dit werk is geïnspireerd op het openbaar bekende werk van Nathan Gotch, Ahrefs en Matt Diggity over zoekmachines en AI-zichtbaarheid, in eigen woorden uitgewerkt voor praktijken in Nederland en België. Het is geen product van hen en bevat geen tekst uit hun video's of cursussen.
+
+ZOALS HET IS
+
+Wat dit is en wie waarvoor verantwoordelijk is, staat in BOUWPAKKET.md.
