@@ -9,7 +9,7 @@ Wie "fysio Zeist" of "coach bij mij in de buurt" zoekt, krijgt eerst een kaart m
 Gratis, op `business.google.com`.
 
 1. **Claimen.** Zoek de praktijknaam in Google Maps. Bestaat er al een profiel, kies dan "Eigenaar van dit bedrijf?". Bestaat het niet, maak het aan. Google controleert dat de praktijk echt is, vaak met een video-opname van de praktijk of een code. Dat kan een paar dagen duren.
-2. **Werk je aan huis of alleen online?** Kies dan een servicegebied en verberg het adres. Een adres opgeven waar geen cliënten komen is tegen de regels van Google.
+2. **Komen cliënten bij je langs?** Laat het adres zien als je er tijdens je openingstijden zelf cliënten ontvangt en er een vast naambord hangt. Werk je aan huis zonder naambord, wil je je huisadres niet openbaar hebben, of ga je naar cliënten toe, kies dan een servicegebied en verberg het adres. Een adres opgeven waar geen cliënten komen, of een gehuurd postadres, is tegen de regels van Google. **Werk je alleen online en zie je nooit cliënten in het echt,** dan kom je volgens Google niet in aanmerking voor een bedrijfsprofiel. Sla dit onderdeel dan over en ga verder met de vermeldingen hieronder.
 3. **Invullen, helemaal:**
    - **Naam:** precies de naam van de praktijk. Geen zoekwoorden of plaatsnaam erachter plakken als die niet bij de naam horen.
    - **Hoofdcategorie:** de belangrijkste keuze. Kies wat de praktijk is ("Fysiotherapeut", "Psychotherapeut", "Life coach"), en zet de andere bij de extra categorieën. Kijk welke categorie de praktijken hebben die nu op de kaart staan.

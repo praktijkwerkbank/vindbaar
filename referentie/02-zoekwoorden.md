@@ -8,7 +8,7 @@ In welke woorden zoekt iemand die deze praktijk nodig heeft? Niet in de woorden 
 
 ## Vier bronnen, allemaal gratis
 
-1. **Wat cliënten zelf zeggen.** Vraag de praktijkhouder naar de zinnen uit intakes, mails en eerste gesprekken. Letterlijk, met de woorden die de cliënt gebruikte. In een kleine niche is dit de beste bron.
+1. **Wat cliënten zelf zeggen.** Vraag de praktijkhouder naar de zinnen uit intakes, mails en eerste gesprekken. Letterlijk, met de woorden die de cliënt gebruikte, maar **zonder naam en zonder details waaraan iemand te herkennen is**. Nooit een hele mail of een dossier plakken: "ik lig elke nacht om vier uur wakker" is genoeg. In een kleine niche is dit de beste bron.
 2. **De suggesties van Google.** Wat Google aanvult als je begint te typen is wat mensen echt intypen. Het script haalt ze op (zie hieronder), of je doet het met de hand.
 3. **Search Console.** Onder **Prestaties** staan de zoekwoorden waarop de site al getoond wordt. Laat de praktijkhouder de lijst exporteren (knop Exporteren, csv) en aan Claude geven. Vaak staan er verrassingen in: woorden waar de site op plek 8 of 12 staat zonder dat er een pagina voor is.
 4. **De Zoekwoordplanner.** Geeft erbij hoe vaak iets gezocht wordt. Dat is stap 3 en het mag later.

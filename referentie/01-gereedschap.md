@@ -63,7 +63,11 @@ Weinig mensen zoeken met Bing, maar ChatGPT gebruikt de zoekresultaten van Bing 
 Doe ze meteen, ze kosten vijf minuten.
 
 1. **Staat de site niet per ongeluk dicht?** In WordPress staat bij Instellingen, Lezen een vinkje "Zoekmachines ontmoedigen deze site te indexeren". Dat hoort uit te staan. Bij bouwers heet het "verbergen voor zoekmachines". Na een nieuwe site of een verhuizing blijft dit vinkje vaak per ongeluk aan staan.
-2. **Mogen AI-assistenten erbij?** Open `/robots.txt`. Staan daar regels met `Disallow: /` onder `GPTBot`, `OAI-SearchBot`, `ClaudeBot`, `PerplexityBot` of `Google-Extended`, dan kunnen die assistenten de site niet lezen. Sommige hosts en beveiligingsdiensten zetten dat standaard aan. Wil de praktijk genoemd worden door AI, dan moet het uit. Het is een keuze van de praktijkhouder: leg uit wat het betekent en laat hem kiezen.
+2. **Mogen AI-assistenten erbij?** Open `/robots.txt` en kijk of er `Disallow: /` staat onder een van deze namen. Het zijn twee verschillende dingen, en de praktijkhouder kan ze los van elkaar kiezen:
+   - **Zoeken:** `OAI-SearchBot` (ChatGPT), `Claude-SearchBot` en `Claude-User` (Claude) en `PerplexityBot` (Perplexity). Staan die dicht, dan kan zo'n assistent de site niet of minder goed gebruiken in zijn antwoorden. Wil de praktijk genoemd worden, dan horen deze open te staan.
+   - **Trainen:** `GPTBot` (OpenAI) en `ClaudeBot` (Anthropic). Die halen tekst op om nieuwe AI-modellen mee te trainen. Dicht zetten mag, en de site blijft dan gewoon vindbaar via de lezers hierboven.
+   - **`Google-Extended`** is geen eigen lezer maar een schakelaar. Hij bepaalt of Google de tekst mag gebruiken om AI-modellen te trainen en als bron in zijn AI-producten buiten de zoekmachine. Op de plek in Google zelf heeft hij geen invloed.
+   Sommige hosts en beveiligingsdiensten zetten alles in één keer dicht. Leg het verschil uit, laat de praktijkhouder kiezen en verander alleen wat hij kiest.
 3. **Eén adres.** Typ de site in met en zonder `www`, en met `http://` in plaats van `https://`. Alle varianten horen op hetzelfde adres uit te komen, met een slotje.
 
 ## Klaar als
